@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Models — auto-downloaded or user-specific
+models/hand_landmarker.task
+models/camera.json
+models/manual_quad.json
+
+# Latency logs
+*.csv
+
+# IDE / agent local state
+.vscode/
+.idea/
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
